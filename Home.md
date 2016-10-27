@@ -1,6 +1,6 @@
 ## The Problem
 
-There are many blog tools that make it easy to edit long form content, but out of the box, they aren't great for pages with many different content types. HTML and CSS frameworks make it easier to build custom User Interfaces, but most require familiarity with editing HTML. Toybox is a component library and build system that makes it easy to compose and edit complex layouts out of structured data. 
+There are many blog tools that make it easy to edit long form content, but out of the box, they aren't great for pages with many different content types. HTML and CSS frameworks make it easier to build custom User Interfaces, but most require familiarity with editing HTML and add extra bloat to your CSS and JavaScript. Toybox is a component library and build system that makes it easy to compose and edit complex layouts out of structured data. 
 
 ## Benefits
 
