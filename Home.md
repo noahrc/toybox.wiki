@@ -46,6 +46,6 @@ JS components contain only JavaScript.
 ### Sass
 Sass components contain only CSS in Sass format.
 
-## Bundled with Webpack
+## Import from npm, bundle with Webpack
 
-Toybox components are meant to be bundled with the webpack. Optimize your assets by creating separate bundles for different sections or pages. 
+Toybox components are available as separate components on npm so you can import what you need and easily share your own components with the world. Toybox is meant to be bundled with the powerful webpack module bundler. Optimize your assets by creating separate bundles for different sections or pages. 
